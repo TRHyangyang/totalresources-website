@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-11-30T08:08:10.937919+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-ed5ea971e0fbd34ba04f8cc3",
+      "date": "2026-11-30",
+      "time": "11-30 06:32",
+      "headline_cn": "Semafor：伊朗里亚尔兑美元跌至历史低位",
+      "headline_en": "",
+      "summary": "据Semafor报道，伊朗里亚尔兑美元汇率周六跌至历史低位。该媒体还报道，欧佩克周日警告，针对能源设施的袭击正妨碍稳定油价的努力。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/11/29/2026/irans-currency-collapses-as-us-sanctions-inflation-bite",
+      "source_publish_time": "2026-11-29T22:32:26Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/11/29/2026/irans-currency-collapses-as-us-sanctions-inflation-bite",
+          "source_publish_time": "2026-11-29T22:32:26Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-3311665a8084f423370da29d",
+      "date": "2026-11-30",
+      "time": "11-30 06:26",
+      "headline_cn": "Semafor：西班牙右翼政党有望在大选中取得多数",
+      "headline_en": "",
+      "summary": "据Semafor报道，西班牙右翼政党有望在周日举行的大选中取得多数。这一选举走势可能促成极右翼政党Vox参与组建执政联盟。",
+      "category": "POLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/11/29/2026/spains-far-right-on-track-for-victory",
+      "source_publish_time": "2026-11-29T22:26:57Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/11/29/2026/spains-far-right-on-track-for-victory",
+          "source_publish_time": "2026-11-29T22:26:57Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-3df8ea8c408352914d61983f",
+      "date": "2026-11-30",
+      "time": "11-30 06:27",
+      "headline_cn": "Semafor：民进党在台湾地方选举中取得进展，北京作出回应",
+      "headline_en": "",
+      "summary": "据Semafor报道，台湾执政的民进党在地方选举中取得进展。北京周日表示将打击台独分裂势力，并推进国家统一。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/11/29/2026/beijing-pushes-back-on-taiwan-elections",
+      "source_publish_time": "2026-11-29T22:27:04Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/11/29/2026/beijing-pushes-back-on-taiwan-elections",
+          "source_publish_time": "2026-11-29T22:27:04Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    }
+  ]
+}

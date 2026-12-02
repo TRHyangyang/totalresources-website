@@ -1,114 +1,93 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-01T08:11:34.071429+08:00",
+  "generated_at": "2026-12-02T08:12:05.477689+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-dbdc16edbdcc54ee286ab85e",
-      "date": "2026-12-01",
-      "time": "12-01 06:26",
-      "headline_cn": "Semafor：台湾公投支持扭转逐步退出核电政策",
-      "headline_en": "Taiwan referendum backs a reversal of nuclear phaseout",
-      "summary": "据Semafor报道，台湾选民在公投中支持扭转逐步退出核电的政策。值得关注的是，核电何时能够补充供电，仍取决于公投结果的后续落实。",
-      "category": "ENERGY",
+      "event_id": "dh-event-b580363a5f2b4cf4f08721ed",
+      "date": "2026-12-02",
+      "time": "12-02 03:49",
+      "headline_cn": "Semafor：美国国会通过能源项目许可改革法案",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国国会通过能源项目许可改革法案。众议院表决结果为249票赞成、176票反对。法案拟限制针对能源项目的诉讼、缩小联邦环境影响审查范围并收紧审查期限。报道预计特朗普将签署法案。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/11/30/2026/taiwan-votes-to-reverse-nuclear-phaseout",
-      "source_publish_time": "2026-11-30T22:26:08Z",
+      "source_url": "https://www.semafor.com/article/12/01/2026/congress-passes-sweeping-energy-permitting-overhaul",
+      "source_publish_time": "2026-12-01T19:49:54Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/11/30/2026/taiwan-votes-to-reverse-nuclear-phaseout",
-          "source_publish_time": "2026-11-30T22:26:08Z"
+          "source_url": "https://www.semafor.com/article/12/01/2026/congress-passes-sweeping-energy-permitting-overhaul",
+          "source_publish_time": "2026-12-01T19:49:54Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-7dfbf09f7ad8015560e9fcc5",
-      "date": "2026-12-01",
-      "time": "11-30 21:51",
-      "headline_cn": "Semafor：尼日尔外长称将对中资石油企业罚款",
-      "headline_en": "Niger foreign minister says Chinese oil firms will face fines",
-      "summary": "据Semafor报道，尼日尔外长表示，将对在该国生产和运输石油的中国企业处以罚款。尼日尔政府指称，中国石油天然气集团将约五十亿美元的原油销售收入留在境外。",
-      "category": "ENERGY",
+      "event_id": "dh-event-f6cc96fb6896ddeedc005097",
+      "date": "2026-12-02",
+      "time": "12-02 07:27",
+      "headline_cn": "Semafor：伯克希尔·哈撒韦宣布巴菲特去世",
+      "headline_en": "",
+      "summary": "据Semafor报道，伯克希尔·哈撒韦宣布，沃伦·巴菲特周二去世，享年96岁。公司在新闻稿中称他安详离世，报道未披露死因。巴菲特于1965年买下伯克希尔，后来在查理·芒格的帮助下将其发展为全球最大企业之一。",
+      "category": "MACRO",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/11/30/2026/niger-to-fine-chinese-firms-that-produce-and-transport-its-oil-over-revenues",
-      "source_publish_time": "2026-11-30T13:51:51Z",
+      "source_url": "https://www.semafor.com/article/12/01/2026/berkshire-hathaways-warren-buffett-dies-at-96",
+      "source_publish_time": "2026-12-01T23:27:59Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/11/30/2026/niger-to-fine-chinese-firms-that-produce-and-transport-its-oil-over-revenues",
-          "source_publish_time": "2026-11-30T13:51:51Z"
+          "source_url": "https://www.semafor.com/article/12/01/2026/berkshire-hathaways-warren-buffett-dies-at-96",
+          "source_publish_time": "2026-12-01T23:27:59Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-aaf193039fde945c9387e42d",
-      "date": "2026-12-01",
-      "time": "11-30 21:43",
-      "headline_cn": "Semafor：尼日利亚丹格特炼油厂IPO募资逾二十亿美元",
-      "headline_en": "Dangote refinery IPO brings in more than two billion dollars",
-      "summary": "据Semafor报道，尼日利亚丹格特炼油厂通过首次公开募股筹资逾二十亿美元。这座位于拉各斯的炼厂是非洲最大的炼厂，扩建工作正在进行。",
+      "event_id": "dh-event-734501995e89f3516aa05f35",
+      "date": "2026-12-02",
+      "time": "12-01 21:03",
+      "headline_cn": "Semafor：美国三季度清洁能源和交通投资同比降22%",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国三季度清洁能源和交通投资同比下降22%，至五百九十亿美元，为连续第四个季度下降。报道援引清洁投资监测报告称，同期消费者在零排放汽车、可再生能源发电与储能及热泵上的支出同比下降近30%。",
       "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/11/30/2026/nigerias-dangote-refinery-raised-more-than-2-billion",
-      "source_publish_time": "2026-11-30T13:43:16Z",
+      "source_url": "https://www.semafor.com/article/12/01/2026/us-clean-energy-and-transport-spending-down-22",
+      "source_publish_time": "2026-12-01T13:03:35Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/11/30/2026/nigerias-dangote-refinery-raised-more-than-2-billion",
-          "source_publish_time": "2026-11-30T13:43:16Z"
+          "source_url": "https://www.semafor.com/article/12/01/2026/us-clean-energy-and-transport-spending-down-22",
+          "source_publish_time": "2026-12-01T13:03:35Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
     },
     {
-      "event_id": "dh-event-e5cf1313edca00a6d59ac532",
-      "date": "2026-12-01",
-      "time": "12-01 06:17",
-      "headline_cn": "Semafor：瑞士公投通过放宽武器出口限制",
-      "headline_en": "Swiss referendum backs looser weapons export restrictions",
-      "summary": "据Semafor报道，瑞士选民在公投中通过放宽对武装冲突参与国的武器出口限制。报道引述批评者称，按公投结果，乌克兰仍不能接收瑞士制造的武器。",
+      "event_id": "dh-event-a52c0d131ab7e7b69d3c3b0d",
+      "date": "2026-12-02",
+      "time": "12-01 21:20",
+      "headline_cn": "Semafor：金正恩抵达北京进行国事访问",
+      "headline_en": "",
+      "summary": "据Semafor报道，朝鲜领导人金正恩已抵达中国首都北京，进行国事访问。报道提到，中国国家主席习近平今年一直寻求改善中朝关系。",
       "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/11/30/2026/switzerland-votes-to-loosen-weapons-exports",
-      "source_publish_time": "2026-11-30T22:17:33Z",
+      "source_url": "https://www.semafor.com/article/12/01/2026/china-and-north-korea-seek-closer-ties-during-beijing-visit",
+      "source_publish_time": "2026-12-01T13:20:36Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/11/30/2026/switzerland-votes-to-loosen-weapons-exports",
-          "source_publish_time": "2026-11-30T22:17:33Z"
+          "source_url": "https://www.semafor.com/article/12/01/2026/china-and-north-korea-seek-closer-ties-during-beijing-visit",
+          "source_publish_time": "2026-12-01T13:20:36Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 4
-    },
-    {
-      "event_id": "dh-event-9420f46603dcce73f21bccda",
-      "date": "2026-12-01",
-      "time": "12-01 06:12",
-      "headline_cn": "Semafor：巴拿马加入反对全球航运碳税的行列",
-      "headline_en": "Panama joins opposition to a global shipping carbon tax",
-      "summary": "据Semafor报道，全球主要船舶登记地之一巴拿马与美国、沙特阿拉伯一道反对全球航运碳税。巴拿马此前曾在联合国气候大会上支持摆脱对化石燃料的依赖。",
-      "category": "TRADE",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
-      "source_publish_time": "2026-11-30T22:12:13Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
-          "source_publish_time": "2026-11-30T22:12:13Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 5
     }
   ]
 }

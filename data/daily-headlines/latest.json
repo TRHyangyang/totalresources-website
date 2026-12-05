@@ -1,89 +1,89 @@
 {
   "schema_version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-04T08:11:17.672141+08:00",
+  "generated_at": "2026-12-05T08:10:17.272808+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-cdcd4eb7304aa1c612c2b22e",
-      "date": "2026-12-04",
-      "time": "12-04 07:35",
-      "headline_cn": "美人工智能工作组为模型安全承诺设定期限",
-      "headline_en": "US AI task force sets deadlines under voluntary safety accord",
-      "summary": "据Semafor报道，特朗普政府人工智能工作组为与前沿模型企业达成的非约束性协议设定期限。企业须在十二月三十一日的期限内组建内部安全团队并聘请外部审计人员。签署企业还同意在一月底前制定内部控制标准。",
-      "category": "TECHNOLOGY",
+      "event_id": "dh-event-8a85cec73cebd1fdbbd86d2a",
+      "date": "2026-12-05",
+      "time": "12-04 21:24",
+      "headline_cn": "埃塞俄比亚议会批准修宪，调整总统职权",
+      "headline_en": "",
+      "summary": "据Semafor报道，埃塞俄比亚议会已批准宪法修正案。修宪方案将把现有总理职权移交给重新设定的总统职位。其中一项修正案为私人持有土地留下空间。",
+      "category": "POLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
-      "source_publish_time": "2026-12-03T23:35:03Z",
+      "source_url": "https://www.semafor.com/article/12/04/2026/ethiopias-prime-minister-abiy-ahmed-in-line-for-presidency",
+      "source_publish_time": "2026-12-04T13:24:30Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
-          "source_publish_time": "2026-12-03T23:35:03Z"
+          "source_url": "https://www.semafor.com/article/12/04/2026/ethiopias-prime-minister-abiy-ahmed-in-line-for-presidency",
+          "source_publish_time": "2026-12-04T13:24:30Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-e79448aa14452f9fdd45f1f0",
-      "date": "2026-12-04",
-      "time": "12-04 02:00",
-      "headline_cn": "美国参院两党高层考虑传唤英伟达全体董事",
-      "headline_en": "US senators weigh subpoenas for Nvidia’s full board",
-      "summary": "据Semafor报道，美国参议院银行委员会主席蒂姆·斯科特表示，他与民主党参议员伊丽莎白·沃伦一致同意考虑传唤英伟达全体董事。参议员皮特·里基茨在黄仁勋出席的公开听证会上提出了这一建议。",
+      "event_id": "dh-event-9c378ca401a505fbbf12aba7",
+      "date": "2026-12-05",
+      "time": "12-04 21:27",
+      "headline_cn": "尼日利亚启动全国光纤网络建设",
+      "headline_en": "",
+      "summary": "据Semafor报道，尼日利亚开始铺设总长九万公里的光纤网络，以扩大该国的互联网覆盖。这项工程规模为十六亿美元，政府计划为负责实施项目的企业引入私人投资，该企业获得政府支持。",
       "category": "FINANCE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members",
-      "source_publish_time": "2026-12-03T18:00:45Z",
+      "source_url": "https://www.semafor.com/article/12/04/2026/nigeria-begins-construction-of-90000-km-fiber-network",
+      "source_publish_time": "2026-12-04T13:27:34Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members",
-          "source_publish_time": "2026-12-03T18:00:45Z"
+          "source_url": "https://www.semafor.com/article/12/04/2026/nigeria-begins-construction-of-90000-km-fiber-network",
+          "source_publish_time": "2026-12-04T13:27:34Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-2c155a925fed4e639ff75eed",
-      "date": "2026-12-04",
-      "time": "12-03 22:09",
-      "headline_cn": "Mistral发布面向汽车碰撞仿真的人工智能模型",
-      "headline_en": "Mistral unveils an AI model for vehicle crash simulation",
-      "summary": "据Semafor报道，法国人工智能公司Mistral发布了一款新模型。这款名为Crashtral的模型面向汽车制造商，用于新车设计阶段的碰撞仿真。Mistral称，该模型利用四万次整车碰撞仿真进行训练。",
-      "category": "TECHNOLOGY",
+      "event_id": "dh-event-05765afeb878c64ade07f7bc",
+      "date": "2026-12-05",
+      "time": "12-04 21:03",
+      "headline_cn": "阿布扎比吸引大型资管机构设立首个海湾办事处",
+      "headline_en": "",
+      "summary": "Semafor报道，按年末预计口径，在阿布扎比金融中心设立首个海湾办事处的资管机构管理的资产合计近5.5万亿美元。已入驻阿布扎比全球市场的机构包括贝恩资本和新加坡淡马锡。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
-      "source_publish_time": "2026-12-03T14:09:44Z",
+      "source_url": "https://www.semafor.com/article/12/04/2026/abu-dhabi-asset-managers-oversee-nearly-55-trillion",
+      "source_publish_time": "2026-12-04T13:03:58Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
-          "source_publish_time": "2026-12-03T14:09:44Z"
+          "source_url": "https://www.semafor.com/article/12/04/2026/abu-dhabi-asset-managers-oversee-nearly-55-trillion",
+          "source_publish_time": "2026-12-04T13:03:58Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
     },
     {
-      "event_id": "dh-event-12700f353a38b2d604a636d8",
-      "date": "2026-12-04",
-      "time": "12-03 20:52",
-      "headline_cn": "比特币跌至逾两年低点",
-      "headline_en": "Bitcoin falls to its lowest level in more than two years",
-      "summary": "据Semafor报道，比特币跌至两年多来的最低点。此前，美国国家安全局称，前沿人工智能企业报告的发现涉及部分现用密码技术的安全性。",
-      "category": "TECHNOLOGY",
+      "event_id": "dh-event-b947f75f4e20692f181b276f",
+      "date": "2026-12-05",
+      "time": "12-04 16:37",
+      "headline_cn": "稳定币发行商Circle与南非金融机构及监管方接洽",
+      "headline_en": "",
+      "summary": "稳定币发行商Circle的首席执行官对Semafor表示，公司正与南非的银行、金融科技企业及监管机构接洽，以探索扩大当地业务。他把南非列为公司看好的新兴市场之一。",
+      "category": "FINANCE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/03/2026/bitcoin-plunges-after-encryption-warnings",
-      "source_publish_time": "2026-12-03T12:52:56Z",
+      "source_url": "https://www.semafor.com/article/12/04/2026/circle-puts-south-africa-at-heart-of-africa-push",
+      "source_publish_time": "2026-12-04T08:37:29Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/03/2026/bitcoin-plunges-after-encryption-warnings",
-          "source_publish_time": "2026-12-03T12:52:56Z"
+          "source_url": "https://www.semafor.com/article/12/04/2026/circle-puts-south-africa-at-heart-of-africa-push",
+          "source_publish_time": "2026-12-04T08:37:29Z"
         }
       ],
       "confidence": "PARTIAL",

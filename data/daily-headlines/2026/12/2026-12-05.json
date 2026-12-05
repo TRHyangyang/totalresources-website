@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-05T08:10:17.272808+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-8a85cec73cebd1fdbbd86d2a",
+      "date": "2026-12-05",
+      "time": "12-04 21:24",
+      "headline_cn": "埃塞俄比亚议会批准修宪，调整总统职权",
+      "headline_en": "",
+      "summary": "据Semafor报道，埃塞俄比亚议会已批准宪法修正案。修宪方案将把现有总理职权移交给重新设定的总统职位。其中一项修正案为私人持有土地留下空间。",
+      "category": "POLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/04/2026/ethiopias-prime-minister-abiy-ahmed-in-line-for-presidency",
+      "source_publish_time": "2026-12-04T13:24:30Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/04/2026/ethiopias-prime-minister-abiy-ahmed-in-line-for-presidency",
+          "source_publish_time": "2026-12-04T13:24:30Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-9c378ca401a505fbbf12aba7",
+      "date": "2026-12-05",
+      "time": "12-04 21:27",
+      "headline_cn": "尼日利亚启动全国光纤网络建设",
+      "headline_en": "",
+      "summary": "据Semafor报道，尼日利亚开始铺设总长九万公里的光纤网络，以扩大该国的互联网覆盖。这项工程规模为十六亿美元，政府计划为负责实施项目的企业引入私人投资，该企业获得政府支持。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/04/2026/nigeria-begins-construction-of-90000-km-fiber-network",
+      "source_publish_time": "2026-12-04T13:27:34Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/04/2026/nigeria-begins-construction-of-90000-km-fiber-network",
+          "source_publish_time": "2026-12-04T13:27:34Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-05765afeb878c64ade07f7bc",
+      "date": "2026-12-05",
+      "time": "12-04 21:03",
+      "headline_cn": "阿布扎比吸引大型资管机构设立首个海湾办事处",
+      "headline_en": "",
+      "summary": "Semafor报道，按年末预计口径，在阿布扎比金融中心设立首个海湾办事处的资管机构管理的资产合计近5.5万亿美元。已入驻阿布扎比全球市场的机构包括贝恩资本和新加坡淡马锡。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/04/2026/abu-dhabi-asset-managers-oversee-nearly-55-trillion",
+      "source_publish_time": "2026-12-04T13:03:58Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/04/2026/abu-dhabi-asset-managers-oversee-nearly-55-trillion",
+          "source_publish_time": "2026-12-04T13:03:58Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-b947f75f4e20692f181b276f",
+      "date": "2026-12-05",
+      "time": "12-04 16:37",
+      "headline_cn": "稳定币发行商Circle与南非金融机构及监管方接洽",
+      "headline_en": "",
+      "summary": "稳定币发行商Circle的首席执行官对Semafor表示，公司正与南非的银行、金融科技企业及监管机构接洽，以探索扩大当地业务。他把南非列为公司看好的新兴市场之一。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/04/2026/circle-puts-south-africa-at-heart-of-africa-push",
+      "source_publish_time": "2026-12-04T08:37:29Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/04/2026/circle-puts-south-africa-at-heart-of-africa-push",
+          "source_publish_time": "2026-12-04T08:37:29Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-08T08:09:47.446702+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-9628d4b286833b8ddb37dbba",
+      "date": "2026-12-08",
+      "time": "12-07 21:24",
+      "headline_cn": "霍尔木兹航运受扰，卡塔尔液化天然气扩建设备延迟交付",
+      "headline_en": "",
+      "summary": "据Semafor报道，霍尔木兹海峡航运受扰，卡塔尔液化天然气扩建所需设备延迟交付。卡塔尔能源部长在多哈论坛预计，液化天然气生产线将在2029年下半年恢复满负荷生产。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/07/2026/war-disruption-delays-qatars-lng-expansion",
+      "source_publish_time": "2026-12-07T13:24:55Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/07/2026/war-disruption-delays-qatars-lng-expansion",
+          "source_publish_time": "2026-12-07T13:24:55Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-54f50439e1dc85683404bdb0",
+      "date": "2026-12-08",
+      "time": "12-07 19:46",
+      "headline_cn": "中国政治局公布稳增长举措，提出稳股市和支持内需",
+      "headline_en": "",
+      "summary": "据Semafor报道，中国政治局公布一揽子稳增长举措。北京重申稳定股市的承诺。官员还公布了支持内需的举措。习近平表示，中国明年将面临复杂的国内外环境。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/07/2026/chinas-politburo-announces-measures-aimed-to-bolster-economic-growth",
+      "source_publish_time": "2026-12-07T11:46:23Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/07/2026/chinas-politburo-announces-measures-aimed-to-bolster-economic-growth",
+          "source_publish_time": "2026-12-07T11:46:23Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-010683bbbe3e492ec5ef3754",
+      "date": "2026-12-08",
+      "time": "12-08 05:11",
+      "headline_cn": "美国国会共和党两院领导层对临时拨款安排有分歧",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国众议院领导层正考虑把临时拨款延至明年三月，拟将参议院提出的国防和农业法案等年末议程留在拨款案之外。参议院多数党领袖约翰·图恩则主张把相关事项合并推进。",
+      "category": "MACRO",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/07/2026/republicans-face-house-senate-spending-standoff",
+      "source_publish_time": "2026-12-07T21:11:52Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/07/2026/republicans-face-house-senate-spending-standoff",
+          "source_publish_time": "2026-12-07T21:11:52Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-7600a9aa227cf880da0a0c2f",
+      "date": "2026-12-08",
+      "time": "12-08 06:17",
+      "headline_cn": "Semafor引备忘录称美国司法部将率先借调反垄断律师",
+      "headline_en": "",
+      "summary": "据Semafor获得的备忘录，美国司法部反垄断部门的律师将率先借调至联邦检察官办公室，处理激增的移民相关人身保护令诉讼。司法部发言人称，这与司法部长此前要求民事诉讼部门处理新增人身保护令申请的备忘录一致。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/07/2026/doj-demotes-antitrust",
+      "source_publish_time": "2026-12-07T22:17:38Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/07/2026/doj-demotes-antitrust",
+          "source_publish_time": "2026-12-07T22:17:38Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    }
+  ]
+}

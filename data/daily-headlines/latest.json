@@ -1,119 +1,72 @@
 {
   "schema_version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-10T09:48:17.272938+08:00",
+  "generated_at": "2026-12-12T08:10:02.647815+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-3e9e7c8a7e2e8034e6c98126",
-      "date": "2026-12-10",
-      "time": "12-10 03:34",
-      "headline_cn": "美联储一致决定加息四分之一个百分点",
+      "event_id": "dh-event-eedd8fccc6f6e2f7c0915e60",
+      "date": "2026-12-12",
+      "time": "12-11 19:28",
+      "headline_cn": "国际能源署预计明年全球石油需求远低于2025年",
       "headline_en": "",
-      "summary": "据Semafor报道，美联储一致决定加息四分之一个百分点。多数官员预计次年可能再加息两到三次。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor转述，国际能源署预计明年全球石油需求将远低于2025年。该机构将需求下降归因于乌克兰和中东冲突造成的供应中断、仍处高位的原油价格，以及全球能源体系的长期变化。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/09/2026/fed-votes-unanimously-to-raise-rates",
-      "source_publish_time": "2026-12-09T19:34:45Z",
+      "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
+      "source_publish_time": "2026-12-11T11:28:16Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/fed-votes-unanimously-to-raise-rates",
-          "source_publish_time": "2026-12-09T19:34:45Z"
+          "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
+          "source_publish_time": "2026-12-11T11:28:16Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-08238ee4542c2da0a65b40ae",
-      "date": "2026-12-10",
-      "time": "12-10 08:15",
-      "headline_cn": "白宫能源主管称美方拟在二十国集团峰会推动能源协议",
+      "event_id": "dh-event-57ea5153abf43a2efcc0e0de",
+      "date": "2026-12-12",
+      "time": "12-12 05:09",
+      "headline_cn": "Semafor：美国参议院短期拨款案遇程序阻延",
       "headline_en": "",
-      "summary": "据Semafor报道，白宫国家能源主导委员会执行主任贾罗德·阿根表示，美国政府希望借二十国集团峰会促成能源协议，以降低美国能源成本。他特别提到液化天然气协议，并称这类协议可能降低成本。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，美国共和党参议员里克·斯科特阻延短期拨款案。特朗普向参议院多数党领袖约翰·图恩表示，他并未推动这一阻延。若参议员无法一致同意提前表决，法案将等到周六才付诸表决，届时可能出现短暂拨款缺口。",
+      "category": "MACRO",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/09/2026/white-house-adviser-teases-g20-energy-deals",
-      "source_publish_time": "2026-12-10T00:15:09Z",
+      "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
+      "source_publish_time": "2026-12-11T21:09:55Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/white-house-adviser-teases-g20-energy-deals",
-          "source_publish_time": "2026-12-10T00:15:09Z"
+          "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
+          "source_publish_time": "2026-12-11T21:09:55Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-cdb792f15db975de0a68fad8",
-      "date": "2026-12-10",
-      "time": "12-09 16:24",
-      "headline_cn": "美国国会两院国防法案草案均含对华AI芯片出口条款",
+      "event_id": "dh-event-0c8bbbf5dceda361abcef5d6",
+      "date": "2026-12-12",
+      "time": "12-11 21:18",
+      "headline_cn": "Africa50物色价值三十亿美元的公路和桥梁资产",
       "headline_en": "",
-      "summary": "据Semafor报道，美国参众两院公布了不同版本的国防法案草案。两份草案都包含针对流向中国的美国人工智能芯片的条款。修订后的法案仍须经两院通过。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，投资平台Africa50已筛选出价值三十亿美元的公路和桥梁资产，未来三年可能引入私营管理。首席执行官阿兰·埃博比塞表示，取得这些政府资产的特许经营权可为新投资筹资。",
+      "category": "MACRO",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
-      "source_publish_time": "2026-12-09T08:24:00Z",
+      "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
+      "source_publish_time": "2026-12-11T13:18:20Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill",
-          "source_publish_time": "2026-12-09T08:24:00Z"
-        },
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/congress-releases-rival-funding-bills-as-shutdown-looms",
-          "source_publish_time": "2026-12-09T22:20:10Z"
+          "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
+          "source_publish_time": "2026-12-11T13:18:20Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
-    },
-    {
-      "event_id": "dh-event-7129e98c0a970d69cc9f679c",
-      "date": "2026-12-10",
-      "time": "12-10 06:20",
-      "headline_cn": "中国十一月消费通胀降至七月以来最低",
-      "headline_en": "",
-      "summary": "据Semafor报道，中国十一月消费通胀放缓，降至七月以来最低水平。分析人士警告，需求持续疲弱、出口增速放缓可能令中国经济再度陷入通缩。",
-      "category": "TRADE",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/09/2026/chinese-consumer-inflation-slows-raising-deflation-fears",
-      "source_publish_time": "2026-12-09T22:20:37Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/chinese-consumer-inflation-slows-raising-deflation-fears",
-          "source_publish_time": "2026-12-09T22:20:37Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 4
-    },
-    {
-      "event_id": "dh-event-0019fe09572dff29a39789f2",
-      "date": "2026-12-10",
-      "time": "12-09 11:29",
-      "headline_cn": "谷歌拟为首个量子计算客户麻省理工学院建造量子计算机",
-      "headline_en": "",
-      "summary": "据Semafor报道，麻省理工学院成为谷歌量子人工智能部门的首个客户。谷歌计划在剑桥的新量子系统实验室建造一台量子计算机，目标于2028年启用。",
-      "category": "TECHNOLOGY",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/09/2026/google-strikes-quantum-computer-deal-with-mit",
-      "source_publish_time": "2026-12-09T03:29:11Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/09/2026/google-strikes-quantum-computer-deal-with-mit",
-          "source_publish_time": "2026-12-09T03:29:11Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 5
     }
   ]
 }

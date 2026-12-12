@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-12T08:10:02.647815+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-eedd8fccc6f6e2f7c0915e60",
+      "date": "2026-12-12",
+      "time": "12-11 19:28",
+      "headline_cn": "国际能源署预计明年全球石油需求远低于2025年",
+      "headline_en": "",
+      "summary": "据Semafor转述，国际能源署预计明年全球石油需求将远低于2025年。该机构将需求下降归因于乌克兰和中东冲突造成的供应中断、仍处高位的原油价格，以及全球能源体系的长期变化。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
+      "source_publish_time": "2026-12-11T11:28:16Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
+          "source_publish_time": "2026-12-11T11:28:16Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-57ea5153abf43a2efcc0e0de",
+      "date": "2026-12-12",
+      "time": "12-12 05:09",
+      "headline_cn": "Semafor：美国参议院短期拨款案遇程序阻延",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国共和党参议员里克·斯科特阻延短期拨款案。特朗普向参议院多数党领袖约翰·图恩表示，他并未推动这一阻延。若参议员无法一致同意提前表决，法案将等到周六才付诸表决，届时可能出现短暂拨款缺口。",
+      "category": "MACRO",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
+      "source_publish_time": "2026-12-11T21:09:55Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
+          "source_publish_time": "2026-12-11T21:09:55Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-0c8bbbf5dceda361abcef5d6",
+      "date": "2026-12-12",
+      "time": "12-11 21:18",
+      "headline_cn": "Africa50物色价值三十亿美元的公路和桥梁资产",
+      "headline_en": "",
+      "summary": "据Semafor报道，投资平台Africa50已筛选出价值三十亿美元的公路和桥梁资产，未来三年可能引入私营管理。首席执行官阿兰·埃博比塞表示，取得这些政府资产的特许经营权可为新投资筹资。",
+      "category": "MACRO",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
+      "source_publish_time": "2026-12-11T13:18:20Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
+          "source_publish_time": "2026-12-11T13:18:20Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    }
+  ]
+}

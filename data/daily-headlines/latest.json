@@ -1,72 +1,114 @@
 {
   "schema_version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-12T08:10:02.647815+08:00",
+  "generated_at": "2026-12-14T08:06:20.527209+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-eedd8fccc6f6e2f7c0915e60",
-      "date": "2026-12-12",
-      "time": "12-11 19:28",
-      "headline_cn": "国际能源署预计明年全球石油需求远低于2025年",
+      "event_id": "dh-event-df5fc54df1cf85b133572043",
+      "date": "2026-12-14",
+      "time": "12-14 06:21",
+      "headline_cn": "印度与加拿大结束全面贸易协定谈判",
       "headline_en": "",
-      "summary": "据Semafor转述，国际能源署预计明年全球石油需求将远低于2025年。该机构将需求下降归因于乌克兰和中东冲突造成的供应中断、仍处高位的原油价格，以及全球能源体系的长期变化。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，印度与加拿大周六结束全面贸易协定谈判，旨在推动经贸关系多元化、减少对美国的依赖。加拿大总理卡尼称，协定将削减或取消关税，涵盖两国超过95%的贸易。",
+      "category": "TRADE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
-      "source_publish_time": "2026-12-11T11:28:16Z",
+      "source_url": "https://www.semafor.com/article/12/13/2026/india-and-canada-finalize-trade-deal",
+      "source_publish_time": "2026-12-13T22:21:05Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
-          "source_publish_time": "2026-12-11T11:28:16Z"
+          "source_url": "https://www.semafor.com/article/12/13/2026/india-and-canada-finalize-trade-deal",
+          "source_publish_time": "2026-12-13T22:21:05Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-57ea5153abf43a2efcc0e0de",
-      "date": "2026-12-12",
-      "time": "12-12 05:09",
-      "headline_cn": "Semafor：美国参议院短期拨款案遇程序阻延",
+      "event_id": "dh-event-d74695538404e9dc94e04c04",
+      "date": "2026-12-14",
+      "time": "12-14 06:17",
+      "headline_cn": "白宫称美中元首会晤预计不会发布重大消息",
       "headline_en": "",
-      "summary": "据Semafor报道，美国共和党参议员里克·斯科特阻延短期拨款案。特朗普向参议院多数党领袖约翰·图恩表示，他并未推动这一阻延。若参议员无法一致同意提前表决，法案将等到周六才付诸表决，届时可能出现短暂拨款缺口。",
-      "category": "MACRO",
+      "summary": "据Semafor报道，白宫表示，预计美国总统特朗普与中国国家主席习近平在二十国集团峰会期间会晤时不会发布重大消息。特朗普此前对两国延长贸易休战持乐观态度。",
+      "category": "FINANCE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
-      "source_publish_time": "2026-12-11T21:09:55Z",
+      "source_url": "https://www.semafor.com/article/12/13/2026/white-house-says-to-expect-no-announcements-from-trump-xi-meeting-at-g20",
+      "source_publish_time": "2026-12-13T22:17:22Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
-          "source_publish_time": "2026-12-11T21:09:55Z"
+          "source_url": "https://www.semafor.com/article/12/13/2026/white-house-says-to-expect-no-announcements-from-trump-xi-meeting-at-g20",
+          "source_publish_time": "2026-12-13T22:17:22Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-0c8bbbf5dceda361abcef5d6",
-      "date": "2026-12-12",
-      "time": "12-11 21:18",
-      "headline_cn": "Africa50物色价值三十亿美元的公路和桥梁资产",
+      "event_id": "dh-event-c5ceae85b4f960a4a138ac7e",
+      "date": "2026-12-14",
+      "time": "12-14 06:16",
+      "headline_cn": "塞尔维亚一家军工厂爆炸，14人死亡、1,700人受伤",
       "headline_en": "",
-      "summary": "据Semafor报道，投资平台Africa50已筛选出价值三十亿美元的公路和桥梁资产，未来三年可能引入私营管理。首席执行官阿兰·埃博比塞表示，取得这些政府资产的特许经营权可为新投资筹资。",
-      "category": "MACRO",
+      "summary": "据Semafor报道，塞尔维亚一家军工厂周六发生爆炸，造成14人死亡、1,700人受伤。塞方没有排除人为破坏的可能，并提到另一处设施当天也发生了一起事件。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
-      "source_publish_time": "2026-12-11T13:18:20Z",
+      "source_url": "https://www.semafor.com/article/12/13/2026/serbia-blast-highlights-defense-dilemma",
+      "source_publish_time": "2026-12-13T22:16:53Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/11/2026/investment-platform-africa50-eyes-3b-pipeline-of-roads-and-bridges",
-          "source_publish_time": "2026-12-11T13:18:20Z"
+          "source_url": "https://www.semafor.com/article/12/13/2026/serbia-blast-highlights-defense-dilemma",
+          "source_publish_time": "2026-12-13T22:16:53Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
+    },
+    {
+      "event_id": "dh-event-848c69f86fce8e9759be07c5",
+      "date": "2026-12-14",
+      "time": "12-14 06:27",
+      "headline_cn": "疑似网络攻击后，美国17个州的政府服务网站下线",
+      "headline_en": "",
+      "summary": "据Semafor报道，疑似网络攻击发生后，美国17个州提供失业救济和薪资服务的政府网站下线。一名州长因此宣布进入与网络安全有关的紧急状态。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+      "source_publish_time": "2026-12-13T22:27:01Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+          "source_publish_time": "2026-12-13T22:27:01Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    },
+    {
+      "event_id": "dh-event-8ba513448245eaec4ebc7ef8",
+      "date": "2026-12-14",
+      "time": "12-14 06:19",
+      "headline_cn": "奈飞取得2030年和2034年男足世界杯美国转播权",
+      "headline_en": "",
+      "summary": "据Semafor报道，流媒体平台奈飞取得2030年和2034年两届男足世界杯在美国的转播权。这笔转播权交易金额约为三十五亿美元。福克斯竞标落败。",
+      "category": "OTHER",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/13/2026/netflix-nabs-rights-to-fifa-world-cup",
+      "source_publish_time": "2026-12-13T22:19:50Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/13/2026/netflix-nabs-rights-to-fifa-world-cup",
+          "source_publish_time": "2026-12-13T22:19:50Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 5
     }
   ]
 }

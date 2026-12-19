@@ -1,110 +1,110 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-18T08:10:36.158977+08:00",
+  "generated_at": "2026-12-19T08:09:09.369582+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-125c03e82f4d686ce0f1f372",
-      "date": "2026-12-18",
-      "time": "12-18 06:26",
-      "headline_cn": "美国参议院一致通过针对中国汽车的禁令法案",
+      "event_id": "dh-event-4e4b9e12358771b89c8ef763",
+      "date": "2026-12-19",
+      "time": "12-18 22:36",
+      "headline_cn": "尼日利亚北向天然气管道投运，本周首次注气",
       "headline_en": "",
-      "summary": "据Semafor报道，美国参议院周四一致通过一项针对中国汽车的禁令法案，还就英伟达芯片流向问题质询了商务部长霍华德·卢特尼克。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，尼日利亚国家石油公司负责人称，一条向该国北部各州输送天然气的管道已投运。这条长600公里的管道本周首次注气，将向首都阿布贾的一座电厂和其他用户供气。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/17/2026/washingtons-china-hawks-dig-in-at-lutnick-hearing",
-      "source_publish_time": "2026-12-17T22:26:05Z",
+      "source_url": "https://www.semafor.com/article/12/18/2026/nigeria-turns-on-natural-gas-pipeline-in-milestone-for-infrastructure-buildout",
+      "source_publish_time": "2026-12-18T14:36:04Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/17/2026/washingtons-china-hawks-dig-in-at-lutnick-hearing",
-          "source_publish_time": "2026-12-17T22:26:05Z"
+          "source_url": "https://www.semafor.com/article/12/18/2026/nigeria-turns-on-natural-gas-pipeline-in-milestone-for-infrastructure-buildout",
+          "source_publish_time": "2026-12-18T14:36:04Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-1ec09996f1ccc4ecde3bb0f9",
-      "date": "2026-12-18",
-      "time": "12-17 23:59",
-      "headline_cn": "中东天然气供应减少，全球煤炭需求预计将创纪录",
+      "event_id": "dh-event-1bcd6881b59d20b33108a8d9",
+      "date": "2026-12-19",
+      "time": "12-18 14:13",
+      "headline_cn": "美国国防授权法案未获通过，三项出口管制法案暂未成法",
       "headline_en": "",
-      "summary": "据Semafor报道，中东天然气供应减少，预计今年全球煤炭需求将达到创纪录的八十九亿吨。国际能源署称，欧洲、美国和中国的煤炭需求均下降，但亚洲其他地区的增量超过了这些降幅，其中印度尤为突出。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，美国多项出口管制法案须另寻立法途径。国会未能通过国防授权法案，芯片安全法案等三项法案暂未成法。众议院外交委员会主席马斯特表示，计划周一提请众议院按简化程序审议。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/17/2026/supply-shortage-of-natural-gas-drives-record-coal-demand",
-      "source_publish_time": "2026-12-17T15:59:58Z",
+      "source_url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+      "source_publish_time": "2026-12-18T06:13:07Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/17/2026/supply-shortage-of-natural-gas-drives-record-coal-demand",
-          "source_publish_time": "2026-12-17T15:59:58Z"
+          "source_url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+          "source_publish_time": "2026-12-18T06:13:07Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-3ac64549f3258e92883b7116",
-      "date": "2026-12-18",
-      "time": "12-17 20:54",
-      "headline_cn": "中国十年期债券收益率有记录以来首次跌破1.5%",
+      "event_id": "dh-event-2fe072fc4e87786ec3c97ec3",
+      "date": "2026-12-19",
+      "time": "12-18 19:57",
+      "headline_cn": "伊朗经济在截至九月的六个月内同比萎缩逾10%",
       "headline_en": "",
-      "summary": "据Semafor报道，中国十年期债券收益率有记录以来首次跌破1.5%，投资者押注中国经济增长将进一步放缓。今年前十一个月，中国投资降幅为疫情以来最大。",
-      "category": "FINANCE",
+      "summary": "据Semafor报道，截至九月的六个月内，伊朗经济同比萎缩逾10%。报道还称，美国威胁与伊朗开展贸易的国家，导致伊朗出口大幅下滑。天然气短缺迫使部分学校停课。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/17/2026/chinas-10-year-bonds-dip-below-15-for-first-time-on-record",
-      "source_publish_time": "2026-12-17T12:54:24Z",
+      "source_url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
+      "source_publish_time": "2026-12-18T11:57:45Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/17/2026/chinas-10-year-bonds-dip-below-15-for-first-time-on-record",
-          "source_publish_time": "2026-12-17T12:54:24Z"
+          "source_url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
+          "source_publish_time": "2026-12-18T11:57:45Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
     },
     {
-      "event_id": "dh-event-359fc5b68ecc5b33d3707c18",
-      "date": "2026-12-18",
-      "time": "12-17 23:53",
-      "headline_cn": "南非MTN承认参与伊朗合作伙伴采购受美国管制的技术",
+      "event_id": "dh-event-6014539cb516c9f868c598e7",
+      "date": "2026-12-19",
+      "time": "12-18 20:48",
+      "headline_cn": "英国央行意外维持利率不变，英镑下跌",
       "headline_en": "",
-      "summary": "据Semafor报道，南非电信公司MTN承认参与了伊朗合作伙伴的采购，所购技术受美国出口管制。MTN已将相关文件交给美国司法部。公司称，正自愿配合调查，尚未受到刑事指控。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，英国央行周四决定维持利率不变，出乎市场意料。市场此前预期英国央行会加息四分之一个百分点。英镑汇率下跌，英国股市上涨。",
+      "category": "FINANCE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/17/2026/south-africas-mtn-admits-iran-sanctions-dealings",
-      "source_publish_time": "2026-12-17T15:53:48Z",
+      "source_url": "https://www.semafor.com/article/12/18/2026/the-uks-boe-is-central-banks-unreliable-boyfriend",
+      "source_publish_time": "2026-12-18T12:48:35Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/17/2026/south-africas-mtn-admits-iran-sanctions-dealings",
-          "source_publish_time": "2026-12-17T15:53:48Z"
+          "source_url": "https://www.semafor.com/article/12/18/2026/the-uks-boe-is-central-banks-unreliable-boyfriend",
+          "source_publish_time": "2026-12-18T12:48:35Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 4
     },
     {
-      "event_id": "dh-event-c806ebf1918503bbb8c1783d",
-      "date": "2026-12-18",
-      "time": "12-18 06:34",
-      "headline_cn": "欧盟对TikTok处以创纪录的二十亿美元罚款",
+      "event_id": "dh-event-8a3b5ce8bc0444fd47588852",
+      "date": "2026-12-19",
+      "time": "12-19 01:22",
+      "headline_cn": "Kodiak AI称已用无人驾驶卡车在得州为宜家运货",
       "headline_en": "",
-      "summary": "据Semafor报道，欧盟周四对TikTok处以创纪录的二十亿美元罚款。欧盟指控这款短视频应用采用容易让人上瘾的设计，损害了年轻用户。",
-      "category": "FINANCE",
+      "summary": "据Semafor报道，自动驾驶卡车企业Kodiak AI本周称，该公司一辆重型卡车正在得州为宜家运货，车上没有任何人员。这辆车目前只跑一条线路，服务一家客户。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/17/2026/tiktok-faces-record-2-billion-eu-fine",
-      "source_publish_time": "2026-12-17T22:34:56Z",
+      "source_url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+      "source_publish_time": "2026-12-18T17:22:50Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/17/2026/tiktok-faces-record-2-billion-eu-fine",
-          "source_publish_time": "2026-12-17T22:34:56Z"
+          "source_url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+          "source_publish_time": "2026-12-18T17:22:50Z"
         }
       ],
       "confidence": "PARTIAL",

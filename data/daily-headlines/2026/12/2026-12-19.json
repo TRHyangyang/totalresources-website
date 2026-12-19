@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-19T08:09:09.369582+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-4e4b9e12358771b89c8ef763",
+      "date": "2026-12-19",
+      "time": "12-18 22:36",
+      "headline_cn": "尼日利亚北向天然气管道投运，本周首次注气",
+      "headline_en": "",
+      "summary": "据Semafor报道，尼日利亚国家石油公司负责人称，一条向该国北部各州输送天然气的管道已投运。这条长600公里的管道本周首次注气，将向首都阿布贾的一座电厂和其他用户供气。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/18/2026/nigeria-turns-on-natural-gas-pipeline-in-milestone-for-infrastructure-buildout",
+      "source_publish_time": "2026-12-18T14:36:04Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/18/2026/nigeria-turns-on-natural-gas-pipeline-in-milestone-for-infrastructure-buildout",
+          "source_publish_time": "2026-12-18T14:36:04Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-1bcd6881b59d20b33108a8d9",
+      "date": "2026-12-19",
+      "time": "12-18 14:13",
+      "headline_cn": "美国国防授权法案未获通过，三项出口管制法案暂未成法",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国多项出口管制法案须另寻立法途径。国会未能通过国防授权法案，芯片安全法案等三项法案暂未成法。众议院外交委员会主席马斯特表示，计划周一提请众议院按简化程序审议。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+      "source_publish_time": "2026-12-18T06:13:07Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+          "source_publish_time": "2026-12-18T06:13:07Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-2fe072fc4e87786ec3c97ec3",
+      "date": "2026-12-19",
+      "time": "12-18 19:57",
+      "headline_cn": "伊朗经济在截至九月的六个月内同比萎缩逾10%",
+      "headline_en": "",
+      "summary": "据Semafor报道，截至九月的六个月内，伊朗经济同比萎缩逾10%。报道还称，美国威胁与伊朗开展贸易的国家，导致伊朗出口大幅下滑。天然气短缺迫使部分学校停课。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
+      "source_publish_time": "2026-12-18T11:57:45Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
+          "source_publish_time": "2026-12-18T11:57:45Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-6014539cb516c9f868c598e7",
+      "date": "2026-12-19",
+      "time": "12-18 20:48",
+      "headline_cn": "英国央行意外维持利率不变，英镑下跌",
+      "headline_en": "",
+      "summary": "据Semafor报道，英国央行周四决定维持利率不变，出乎市场意料。市场此前预期英国央行会加息四分之一个百分点。英镑汇率下跌，英国股市上涨。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/18/2026/the-uks-boe-is-central-banks-unreliable-boyfriend",
+      "source_publish_time": "2026-12-18T12:48:35Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/18/2026/the-uks-boe-is-central-banks-unreliable-boyfriend",
+          "source_publish_time": "2026-12-18T12:48:35Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    },
+    {
+      "event_id": "dh-event-8a3b5ce8bc0444fd47588852",
+      "date": "2026-12-19",
+      "time": "12-19 01:22",
+      "headline_cn": "Kodiak AI称已用无人驾驶卡车在得州为宜家运货",
+      "headline_en": "",
+      "summary": "据Semafor报道，自动驾驶卡车企业Kodiak AI本周称，该公司一辆重型卡车正在得州为宜家运货，车上没有任何人员。这辆车目前只跑一条线路，服务一家客户。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+      "source_publish_time": "2026-12-18T17:22:50Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/18/2026/kodiak-ai-launches-first-driverless-truck-with-ikea",
+          "source_publish_time": "2026-12-18T17:22:50Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 5
+    }
+  ]
+}

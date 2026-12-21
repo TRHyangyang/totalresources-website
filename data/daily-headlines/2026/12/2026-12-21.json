@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-21T08:09:58.324487+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-691fe5c48002221e8dd6656e",
+      "date": "2026-12-21",
+      "time": "12-21 06:24",
+      "headline_cn": "美国参议院一致通过收紧人工智能芯片出口管制的法案",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国参议院周日一致通过一项旨在收紧人工智能芯片出口管制的法案。报道预计，这项法案很可能在周一送交美国众议院。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
+      "source_publish_time": "2026-12-20T22:24:57Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
+          "source_publish_time": "2026-12-20T22:24:57Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-70d9593a820fb4cfddb694bc",
+      "date": "2026-12-21",
+      "time": "12-21 06:22",
+      "headline_cn": "据报美国情报部门认为俄方涉及塞尔维亚军工厂爆炸案",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国情报部门评估认为，塞尔维亚一家军工厂的爆炸是俄罗斯军事情报机构所为。塞尔维亚正寻求国际协助调查这起爆炸。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
+      "source_publish_time": "2026-12-20T22:22:11Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
+          "source_publish_time": "2026-12-20T22:22:11Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-cc03dd9e0faa07955ba3a3ee",
+      "date": "2026-12-21",
+      "time": "12-21 06:19",
+      "headline_cn": "以色列反政府抗议演变为暴力事件",
+      "headline_en": "",
+      "summary": "据Semafor报道，反对以色列总理加迪·艾森科特政府的抗议活动周六演变为暴力事件。以色列前领导人内塔尼亚胡再次呼吁推翻新政府。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/20/2026/israeli-anti-government-protests-intensify",
+      "source_publish_time": "2026-12-20T22:19:57Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/20/2026/israeli-anti-government-protests-intensify",
+          "source_publish_time": "2026-12-20T22:19:57Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-ae252c69ddea443500a743c2",
+      "date": "2026-12-21",
+      "time": "12-21 06:19",
+      "headline_cn": "美军特种兵在Polymarket押注案中被判电信欺诈罪成立",
+      "headline_en": "",
+      "summary": "据Semafor报道，一名美国特种部队士兵被判电信欺诈罪成立。他押注委内瑞拉总统马杜罗下台，赢得逾四十万美元。他此前被控利用接触军事机密的机会在Polymarket下注。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/20/2026/us-soldier-convicted-over-polymarket-bets",
+      "source_publish_time": "2026-12-20T22:19:04Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/20/2026/us-soldier-convicted-over-polymarket-bets",
+          "source_publish_time": "2026-12-20T22:19:04Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    }
+  ]
+}

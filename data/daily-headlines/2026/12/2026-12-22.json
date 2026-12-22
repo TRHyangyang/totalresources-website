@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-22T08:08:44.483576+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-68e568560e18bb27f733b79b",
+      "date": "2026-12-22",
+      "time": "12-22 06:29",
+      "headline_cn": "美国众议院通过限制人工智能芯片出口的法案",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国众议院周一通过了一项限制人工智能芯片出口的法案。白宫尚未说明美国总统特朗普将签署该法案还是行使否决权。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/21/2026/us-house-passes-tighter-restrictions-on-chip-exports",
+      "source_publish_time": "2026-12-21T22:29:43Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/21/2026/us-house-passes-tighter-restrictions-on-chip-exports",
+          "source_publish_time": "2026-12-21T22:29:43Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-b1cce368a58280c4c8679561",
+      "date": "2026-12-22",
+      "time": "12-21 19:21",
+      "headline_cn": "乌军袭击刻赤大桥，俄军一周内袭击乌能源设施逾180次",
+      "headline_en": "",
+      "summary": "据Semafor报道，乌克兰军队袭击了刻赤大桥，意在削弱俄方在克里米亚半岛的后勤保障能力。过去一周，俄罗斯军队对乌克兰的能源设施发动了超过180次袭击。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
+      "source_publish_time": "2026-12-21T11:21:07Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/21/2026/russia-and-ukraine-continue-attacks-despite-christmas-ceasefire-agreement",
+          "source_publish_time": "2026-12-21T11:21:07Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-f6adc382e7100195e1311068",
+      "date": "2026-12-22",
+      "time": "12-21 20:35",
+      "headline_cn": "据报纽约联储已完成对大型银行私人信贷风险敞口的审查",
+      "headline_en": "",
+      "summary": "据Semafor援引知情人士报道，纽约联储已完成历时数月的审查，评估大型银行对私人信贷机构的风险敞口。知情人士称，受查银行获得了评分。美联储走访了约20家银行，具体发现尚不清楚。美联储拒绝置评。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/21/2026/federal-reserve-completes-review-of-bank-exposure-to-private-credit",
+      "source_publish_time": "2026-12-21T12:35:47Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/21/2026/federal-reserve-completes-review-of-bank-exposure-to-private-credit",
+          "source_publish_time": "2026-12-21T12:35:47Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-2490ac5cdf1020562def8d51",
+      "date": "2026-12-22",
+      "time": "12-21 21:16",
+      "headline_cn": "塞内加尔二十二亿美元贷款方案获中法等债权国支持",
+      "headline_en": "",
+      "summary": "据Semafor报道，由中国和法国牵头的债权国支持国际货币基金组织向塞内加尔提供二十二亿美元新贷款，并敦促该组织尽快批准。包括美国和日本在内的20个债权国承诺与塞内加尔重新谈判偿债安排。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/21/2026/senegal-wins-creditor-backing-for-22-billion-imf-loan",
+      "source_publish_time": "2026-12-21T13:16:05Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/21/2026/senegal-wins-creditor-backing-for-22-billion-imf-loan",
+          "source_publish_time": "2026-12-21T13:16:05Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    },
+    {
+      "event_id": "dh-event-66b4cabebccfa620e5a6208b",
+      "date": "2026-12-22",
+      "time": "12-22 06:14",
+      "headline_cn": "欧洲天然气价格跌至四个月低点",
+      "headline_en": "",
+      "summary": "据Semafor报道，欧洲天然气价格跌至四个月来的最低水平。报道指出，强烈的厄尔尼诺现象使欧洲天气偏暖，加上亚洲需求低于预期，推动气价下跌。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/21/2026/european-gas-prices-drop-to-four-month-low-on-mild-weather",
+      "source_publish_time": "2026-12-21T22:14:36Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/21/2026/european-gas-prices-drop-to-four-month-low-on-mild-weather",
+          "source_publish_time": "2026-12-21T22:14:36Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 5
+    }
+  ]
+}

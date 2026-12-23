@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-23T08:10:31.715735+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-ad1efe4cdff13904a2e117f9",
+      "date": "2026-12-23",
+      "time": "12-23 07:00",
+      "headline_cn": "伊拉克境内袭击致三名伊朗人死亡，伊朗表示谴责",
+      "headline_en": "",
+      "summary": "据Semafor报道，伊拉克境内发生一起疑由美方发动的袭击，三名伊朗人丧生，伊朗对此表示谴责。袭击发生在美国总统特朗普与以色列新总理艾森科特首次会面的前一天。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
+      "source_publish_time": "2026-12-22T23:00:34Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
+          "source_publish_time": "2026-12-22T23:00:34Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-db97ad762e03100072f3731a",
+      "date": "2026-12-23",
+      "time": "12-23 05:00",
+      "headline_cn": "中国、日本、荷兰和欧盟对美国出口管制法案提出异议",
+      "headline_en": "",
+      "summary": "据Semafor报道，荷兰、欧盟、日本和中国均对美国国会新近通过的出口管制法案提出异议。截至报道时，美国国会尚未将法案送交白宫。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
+      "source_publish_time": "2026-12-22T21:00:53Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
+          "source_publish_time": "2026-12-22T21:00:53Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-1e8a9b7e6841937e9fa47012",
+      "date": "2026-12-23",
+      "time": "12-23 06:56",
+      "headline_cn": "智利就铜矿泄漏事件对英美资源集团高管提出刑事指控",
+      "headline_en": "",
+      "summary": "据Semafor报道，一起铜矿泄漏事件威胁到圣地亚哥的饮用水安全。智利已对英国矿业公司英美资源集团的高管提出刑事指控，并推动实施制裁。该公司首席执行官已赴智利应对危机。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
+      "source_publish_time": "2026-12-22T22:56:14Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
+          "source_publish_time": "2026-12-22T22:56:14Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    },
+    {
+      "event_id": "dh-event-cf23aeb7326ab2c1c466e888",
+      "date": "2026-12-23",
+      "time": "12-22 21:24",
+      "headline_cn": "美元兑日元重回162附近，交易员关注当局会否再度干预",
+      "headline_en": "",
+      "summary": "据Semafor报道，日元汇率回到每美元兑162日元附近，交易员正关注当局是否会再度干预汇市。日本央行近期加息前，美联储刚刚以相同幅度加息。",
+      "category": "FINANCE",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
+      "source_publish_time": "2026-12-22T13:24:19Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
+          "source_publish_time": "2026-12-22T13:24:19Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    },
+    {
+      "event_id": "dh-event-af5bd2aca0b232d69fcdb234",
+      "date": "2026-12-23",
+      "time": "12-22 19:10",
+      "headline_cn": "澳大利亚政府部门、银行和零售商遭网络攻击",
+      "headline_en": "",
+      "summary": "据Semafor报道，澳大利亚总理警告，该国正遭遇前所未有的网络攻击潮。最新一轮攻击波及负责国家安全的政府部门，以及主要银行和零售商。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
+      "source_publish_time": "2026-12-22T11:10:12Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
+          "source_publish_time": "2026-12-22T11:10:12Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 5
+    }
+  ]
+}

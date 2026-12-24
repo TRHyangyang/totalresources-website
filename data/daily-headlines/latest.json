@@ -1,110 +1,110 @@
 {
   "schema_version": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-23T08:10:31.715735+08:00",
+  "generated_at": "2026-12-24T08:11:08.786857+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-ad1efe4cdff13904a2e117f9",
-      "date": "2026-12-23",
-      "time": "12-23 07:00",
-      "headline_cn": "伊拉克境内袭击致三名伊朗人死亡，伊朗表示谴责",
+      "event_id": "dh-event-d04dcb23697b6f5106ba9de2",
+      "date": "2026-12-24",
+      "time": "12-24 06:26",
+      "headline_cn": "美方称中美贸易休战延长六个月",
       "headline_en": "",
-      "summary": "据Semafor报道，伊拉克境内发生一起疑由美方发动的袭击，三名伊朗人丧生，伊朗对此表示谴责。袭击发生在美国总统特朗普与以色列新总理艾森科特首次会面的前一天。",
+      "summary": "据Semafor报道，美方周三表示，中美已将贸易休战期延长六个月。报道还称，为回应美国国会通过的出口管制法案，中国正考虑对稀土出口实施新的限制，选项包括全面禁止出口。",
       "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
-      "source_publish_time": "2026-12-22T23:00:34Z",
+      "source_url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
+      "source_publish_time": "2026-12-23T22:26:46Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/22/2026/iran-looms-over-eisenkot-trump-meeting",
-          "source_publish_time": "2026-12-22T23:00:34Z"
+          "source_url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
+          "source_publish_time": "2026-12-23T22:26:46Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-db97ad762e03100072f3731a",
-      "date": "2026-12-23",
-      "time": "12-23 05:00",
-      "headline_cn": "中国、日本、荷兰和欧盟对美国出口管制法案提出异议",
+      "event_id": "dh-event-da5641d01d0bb6099e02ab37",
+      "date": "2026-12-24",
+      "time": "12-23 19:28",
+      "headline_cn": "特朗普称暂无计划恢复对伊军事行动，油价下跌",
       "headline_en": "",
-      "summary": "据Semafor报道，荷兰、欧盟、日本和中国均对美国国会新近通过的出口管制法案提出异议。截至报道时，美国国会尚未将法案送交白宫。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，以色列总理艾森科特就任后首次与美国总统特朗普会晤。特朗普会后表示，美方暂无恢复对伊朗军事行动的计划。油价应声下跌。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
-      "source_publish_time": "2026-12-22T21:00:53Z",
+      "source_url": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
+      "source_publish_time": "2026-12-23T11:28:23Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
-          "source_publish_time": "2026-12-22T21:00:53Z"
+          "source_url": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
+          "source_publish_time": "2026-12-23T11:28:23Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-1e8a9b7e6841937e9fa47012",
-      "date": "2026-12-23",
-      "time": "12-23 06:56",
-      "headline_cn": "智利就铜矿泄漏事件对英美资源集团高管提出刑事指控",
+      "event_id": "dh-event-0495312e364f8e92a05e591f",
+      "date": "2026-12-24",
+      "time": "12-24 06:22",
+      "headline_cn": "美国十一月通胀指标创三年新高，新屋销量降至四年低点",
       "headline_en": "",
-      "summary": "据Semafor报道，一起铜矿泄漏事件威胁到圣地亚哥的饮用水安全。智利已对英国矿业公司英美资源集团的高管提出刑事指控，并推动实施制裁。该公司首席执行官已赴智利应对危机。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，美联储偏好的通胀指标在十一月升至三年来最高水平，市场对美联储在下次会议上加息的预期随之升温。同期公布的数据显示，美国十一月新屋销量降至四年来最低水平。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
-      "source_publish_time": "2026-12-22T22:56:14Z",
+      "source_url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
+      "source_publish_time": "2026-12-23T22:22:03Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/22/2026/chile-threatens-sanctions-over-mining-spill",
-          "source_publish_time": "2026-12-22T22:56:14Z"
+          "source_url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
+          "source_publish_time": "2026-12-23T22:22:03Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
     },
     {
-      "event_id": "dh-event-cf23aeb7326ab2c1c466e888",
-      "date": "2026-12-23",
-      "time": "12-22 21:24",
-      "headline_cn": "美元兑日元重回162附近，交易员关注当局会否再度干预",
+      "event_id": "dh-event-b053a39b4fe6abae9bda6170",
+      "date": "2026-12-24",
+      "time": "12-23 21:19",
+      "headline_cn": "美国考虑向刚果（金）铜钴矿企Chemaf提供贷款",
       "headline_en": "",
-      "summary": "据Semafor报道，日元汇率回到每美元兑162日元附近，交易员正关注当局是否会再度干预汇市。日本央行近期加息前，美联储刚刚以相同幅度加息。",
-      "category": "FINANCE",
+      "summary": "据Semafor报道，美国政府开发融资机构公布的文件显示，该机构正考虑向刚果（金）铜钴矿企Chemaf提供贷款，额度上限约为两亿五千万美元。按该方案，约两亿美元将用于现有贷款的再融资，余款将用于Etoile矿的后续工程。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
-      "source_publish_time": "2026-12-22T13:24:19Z",
+      "source_url": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
+      "source_publish_time": "2026-12-23T13:19:19Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/22/2026/whats-next-for-the-yen-carry-trade",
-          "source_publish_time": "2026-12-22T13:24:19Z"
+          "source_url": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
+          "source_publish_time": "2026-12-23T13:19:19Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 4
     },
     {
-      "event_id": "dh-event-af5bd2aca0b232d69fcdb234",
-      "date": "2026-12-23",
-      "time": "12-22 19:10",
-      "headline_cn": "澳大利亚政府部门、银行和零售商遭网络攻击",
+      "event_id": "dh-event-628615a1e24cf3a6553c7ecc",
+      "date": "2026-12-24",
+      "time": "12-23 21:00",
+      "headline_cn": "标普全球将英伟达信用评级下调一档至AA-",
       "headline_en": "",
-      "summary": "据Semafor报道，澳大利亚总理警告，该国正遭遇前所未有的网络攻击潮。最新一轮攻击波及负责国家安全的政府部门，以及主要银行和零售商。",
+      "summary": "Semafor刊发的评论文章称，标普全球将英伟达的信用评级下调一档至AA-，仍属投资级。标普指出，英伟达在监督和内部控制方面存在薄弱环节。",
       "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
-      "source_publish_time": "2026-12-22T11:10:12Z",
+      "source_url": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+      "source_publish_time": "2026-12-23T13:00:40Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/22/2026/australia-warns-of-a-surge-in-cyberattacks",
-          "source_publish_time": "2026-12-22T11:10:12Z"
+          "source_url": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
+          "source_publish_time": "2026-12-23T13:00:40Z"
         }
       ],
       "confidence": "PARTIAL",

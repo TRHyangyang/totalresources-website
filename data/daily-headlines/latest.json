@@ -1,114 +1,93 @@
 {
   "schema_version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-24T08:11:08.786857+08:00",
+  "generated_at": "2026-12-25T08:09:48.877126+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-d04dcb23697b6f5106ba9de2",
-      "date": "2026-12-24",
-      "time": "12-24 06:26",
-      "headline_cn": "美方称中美贸易休战延长六个月",
+      "event_id": "dh-event-aef0c23b1f38713219f8cf0c",
+      "date": "2026-12-25",
+      "time": "12-25 06:10",
+      "headline_cn": "美驻比利时大使称美国拟填补欧洲液化天然气缺口",
       "headline_en": "",
-      "summary": "据Semafor报道，美方周三表示，中美已将贸易休战期延长六个月。报道还称，为回应美国国会通过的出口管制法案，中国正考虑对稀土出口实施新的限制，选项包括全面禁止出口。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor转述，美国驻比利时大使向《金融时报》表示，针对俄罗斯天然气的制裁将于下月生效，美国拟填补欧洲由此产生的液化天然气供应缺口。按这项安排，美国未来13年向欧洲供应的天然气价值可能达四百五十亿美元。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-      "source_publish_time": "2026-12-23T22:26:46Z",
+      "source_url": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
+      "source_publish_time": "2026-12-24T22:10:45Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/23/2026/us-china-extend-trade-truce-amid-dispute-over-export-controls",
-          "source_publish_time": "2026-12-23T22:26:46Z"
+          "source_url": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
+          "source_publish_time": "2026-12-24T22:10:45Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-da5641d01d0bb6099e02ab37",
-      "date": "2026-12-24",
-      "time": "12-23 19:28",
-      "headline_cn": "特朗普称暂无计划恢复对伊军事行动，油价下跌",
+      "event_id": "dh-event-3964cd5f3b2d88492877dfda",
+      "date": "2026-12-25",
+      "time": "12-24 19:14",
+      "headline_cn": "俄军在圣诞停火前袭击乌克兰，数十人死亡",
       "headline_en": "",
-      "summary": "据Semafor报道，以色列总理艾森科特就任后首次与美国总统特朗普会晤。特朗普会后表示，美方暂无恢复对伊朗军事行动的计划。油价应声下跌。",
+      "summary": "据Semafor报道，美国斡旋的俄乌圣诞停火于周三晚生效。就在停火生效前数小时，俄军袭击乌克兰，造成数十人死亡，乌方能源基础设施也遭到打击。",
       "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
-      "source_publish_time": "2026-12-23T11:28:23Z",
+      "source_url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+      "source_publish_time": "2026-12-24T11:14:23Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
-          "source_publish_time": "2026-12-23T11:28:23Z"
+          "source_url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
+          "source_publish_time": "2026-12-24T11:14:23Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-0495312e364f8e92a05e591f",
-      "date": "2026-12-24",
-      "time": "12-24 06:22",
-      "headline_cn": "美国十一月通胀指标创三年新高，新屋销量降至四年低点",
+      "event_id": "dh-event-d43f630a27432a206d88c0c8",
+      "date": "2026-12-25",
+      "time": "12-24 19:50",
+      "headline_cn": "据报日产与本田重启合并谈判，另与丰田商谈发动机技术合作",
       "headline_en": "",
-      "summary": "据Semafor报道，美联储偏好的通胀指标在十一月升至三年来最高水平，市场对美联储在下次会议上加息的预期随之升温。同期公布的数据显示，美国十一月新屋销量降至四年来最低水平。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，日产汽车已重启与本田的合并谈判。日产还在与丰田商谈合作开发发动机技术。日本车企希望通过联手应对中国同行快速崛起带来的竞争。",
+      "category": "FINANCE",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
-      "source_publish_time": "2026-12-23T22:22:03Z",
+      "source_url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+      "source_publish_time": "2026-12-24T11:50:54Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/23/2026/hot-us-inflation-reading-bolsters-case-for-fed-hike",
-          "source_publish_time": "2026-12-23T22:22:03Z"
+          "source_url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
+          "source_publish_time": "2026-12-24T11:50:54Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
     },
     {
-      "event_id": "dh-event-b053a39b4fe6abae9bda6170",
-      "date": "2026-12-24",
-      "time": "12-23 21:19",
-      "headline_cn": "美国考虑向刚果（金）铜钴矿企Chemaf提供贷款",
+      "event_id": "dh-event-141edab395e50931c17222a7",
+      "date": "2026-12-25",
+      "time": "12-24 19:55",
+      "headline_cn": "联合国批准由圭亚那外交官担任临时负责人",
       "headline_en": "",
-      "summary": "据Semafor报道，美国政府开发融资机构公布的文件显示，该机构正考虑向刚果（金）铜钴矿企Chemaf提供贷款，额度上限约为两亿五千万美元。按该方案，约两亿美元将用于现有贷款的再融资，余款将用于Etoile矿的后续工程。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，联合国已批准由一名圭亚那外交官担任临时负责人。分析人士认为，安理会成员就正式负责人人选仍有很大分歧。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
-      "source_publish_time": "2026-12-23T13:19:19Z",
+      "source_url": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
+      "source_publish_time": "2026-12-24T11:55:30Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/23/2026/us-weighs-250m-loan-to-dr-congo-miner-chemaf",
-          "source_publish_time": "2026-12-23T13:19:19Z"
+          "source_url": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
+          "source_publish_time": "2026-12-24T11:55:30Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 4
-    },
-    {
-      "event_id": "dh-event-628615a1e24cf3a6553c7ecc",
-      "date": "2026-12-24",
-      "time": "12-23 21:00",
-      "headline_cn": "标普全球将英伟达信用评级下调一档至AA-",
-      "headline_en": "",
-      "summary": "Semafor刊发的评论文章称，标普全球将英伟达的信用评级下调一档至AA-，仍属投资级。标普指出，英伟达在监督和内部控制方面存在薄弱环节。",
-      "category": "TECHNOLOGY",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
-      "source_publish_time": "2026-12-23T13:00:40Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop",
-          "source_publish_time": "2026-12-23T13:00:40Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 5
     }
   ]
 }

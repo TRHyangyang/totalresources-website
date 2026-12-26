@@ -1,93 +1,72 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-25T08:09:48.877126+08:00",
+  "generated_at": "2026-12-26T08:07:49.723112+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-aef0c23b1f38713219f8cf0c",
-      "date": "2026-12-25",
-      "time": "12-25 06:10",
-      "headline_cn": "美驻比利时大使称美国拟填补欧洲液化天然气缺口",
+      "event_id": "dh-event-ff1a7948276bec530ce0b76a",
+      "date": "2026-12-26",
+      "time": "12-25 19:04",
+      "headline_cn": "美国芯片转运至中国引发争议，新加坡拟起诉Megaspeed",
       "headline_en": "",
-      "summary": "据Semafor转述，美国驻比利时大使向《金融时报》表示，针对俄罗斯天然气的制裁将于下月生效，美国拟填补欧洲由此产生的液化天然气供应缺口。按这项安排，美国未来13年向欧洲供应的天然气价值可能达四百五十亿美元。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，新加坡拟对一家卷入美国芯片转运至中国事件的东南亚企业提起刑事指控。当地法院文件显示，Megaspeed预计将于周一被起诉。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
-      "source_publish_time": "2026-12-24T22:10:45Z",
+      "source_url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
+      "source_publish_time": "2026-12-25T11:04:27Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/24/2026/europe-to-bolster-energy-supplies-and-grid-resilience",
-          "source_publish_time": "2026-12-24T22:10:45Z"
+          "source_url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
+          "source_publish_time": "2026-12-25T11:04:27Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-3964cd5f3b2d88492877dfda",
-      "date": "2026-12-25",
-      "time": "12-24 19:14",
-      "headline_cn": "俄军在圣诞停火前袭击乌克兰，数十人死亡",
+      "event_id": "dh-event-2daf3494082f3c898c7944d4",
+      "date": "2026-12-26",
+      "time": "12-25 19:11",
+      "headline_cn": "特朗普称正考虑近期是否对古巴采取军事行动",
       "headline_en": "",
-      "summary": "据Semafor报道，美国斡旋的俄乌圣诞停火于周三晚生效。就在停火生效前数小时，俄军袭击乌克兰，造成数十人死亡，乌方能源基础设施也遭到打击。",
-      "category": "ENERGY",
+      "summary": "据Semafor报道，美国总统特朗普表示，他正在考虑是否近期对古巴采取军事行动。古巴总统呼吁加强军事防御准备。中国敦促特朗普停止威胁古巴。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-      "source_publish_time": "2026-12-24T11:14:23Z",
+      "source_url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
+      "source_publish_time": "2026-12-25T11:11:26Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/24/2026/russian-strikes-on-ukraine-killed-dozens-hours-before-christmas-ceasefire",
-          "source_publish_time": "2026-12-24T11:14:23Z"
+          "source_url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
+          "source_publish_time": "2026-12-25T11:11:26Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-d43f630a27432a206d88c0c8",
-      "date": "2026-12-25",
-      "time": "12-24 19:50",
-      "headline_cn": "据报日产与本田重启合并谈判，另与丰田商谈发动机技术合作",
+      "event_id": "dh-event-4a8185536ee4792fb7587339",
+      "date": "2026-12-26",
+      "time": "12-25 19:08",
+      "headline_cn": "微软研究称，一起针对金融机构的攻击五天内词元费用低至30美元",
       "headline_en": "",
-      "summary": "据Semafor报道，日产汽车已重启与本田的合并谈判。日产还在与丰田商谈合作开发发动机技术。日本车企希望通过联手应对中国同行快速崛起带来的竞争。",
-      "category": "FINANCE",
+      "summary": "据Semafor报道，微软发布了一项研究，介绍黑客如何使用AI智能体。研究发现，在一起针对金融机构的攻击中，攻击者五天内的词元（token）费用低至30美元。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
-      "source_publish_time": "2026-12-24T11:50:54Z",
+      "source_url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+      "source_publish_time": "2026-12-25T11:08:54Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/24/2026/japan-automakers-work-together-to-counter-fast-growing-chinese-threat",
-          "source_publish_time": "2026-12-24T11:50:54Z"
+          "source_url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
+          "source_publish_time": "2026-12-25T11:08:54Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
-    },
-    {
-      "event_id": "dh-event-141edab395e50931c17222a7",
-      "date": "2026-12-25",
-      "time": "12-24 19:55",
-      "headline_cn": "联合国批准由圭亚那外交官担任临时负责人",
-      "headline_en": "",
-      "summary": "据Semafor报道，联合国已批准由一名圭亚那外交官担任临时负责人。分析人士认为，安理会成员就正式负责人人选仍有很大分歧。",
-      "category": "GEOPOLITICS",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
-      "source_publish_time": "2026-12-24T11:55:30Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/24/2026/un-approves-interim-head-but-fissures-over-permanent-leader-linger",
-          "source_publish_time": "2026-12-24T11:55:30Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 4
     }
   ]
 }

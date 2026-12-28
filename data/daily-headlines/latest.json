@@ -1,72 +1,93 @@
 {
   "schema_version": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-26T08:07:49.723112+08:00",
+  "generated_at": "2026-12-28T08:10:45.059016+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-ff1a7948276bec530ce0b76a",
-      "date": "2026-12-26",
-      "time": "12-25 19:04",
-      "headline_cn": "美国芯片转运至中国引发争议，新加坡拟起诉Megaspeed",
+      "event_id": "dh-event-70c15c7daa4e6474b6b9108d",
+      "date": "2026-12-28",
+      "time": "12-28 06:15",
+      "headline_cn": "中国第三方支付系统成黑客目标，日本个人编号可能泄露",
       "headline_en": "",
-      "summary": "据Semafor报道，新加坡拟对一家卷入美国芯片转运至中国事件的东南亚企业提起刑事指控。当地法院文件显示，Megaspeed预计将于周一被起诉。",
+      "summary": "据Semafor转引财新报道，黑客将中国的第三方支付系统作为攻击目标。Semafor另称，日本一个政府网站遭到攻击，可用于申领养老金和申请护照的个人编号可能已泄露。",
       "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
-      "source_publish_time": "2026-12-25T11:04:27Z",
+      "source_url": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
+      "source_publish_time": "2026-12-27T22:15:22Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/25/2026/singapore-set-to-charge-megaspeed-over-chip-diversion",
-          "source_publish_time": "2026-12-25T11:04:27Z"
+          "source_url": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
+          "source_publish_time": "2026-12-27T22:15:22Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-2daf3494082f3c898c7944d4",
-      "date": "2026-12-26",
-      "time": "12-25 19:11",
-      "headline_cn": "特朗普称正考虑近期是否对古巴采取军事行动",
+      "event_id": "dh-event-8c9cd8f137deb451772e3481",
+      "date": "2026-12-28",
+      "time": "12-28 06:11",
+      "headline_cn": "以色列称已击杀真主党参谋长",
       "headline_en": "",
-      "summary": "据Semafor报道，美国总统特朗普表示，他正在考虑是否近期对古巴采取军事行动。古巴总统呼吁加强军事防御准备。中国敦促特朗普停止威胁古巴。",
+      "summary": "据Semafor报道，以色列称其周六击杀了真主党参谋长，目的是消除迫在眉睫的威胁。Semafor称，这是以色列新政府首次在境外显著升级军事行动。",
       "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
-      "source_publish_time": "2026-12-25T11:11:26Z",
+      "source_url": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
+      "source_publish_time": "2026-12-27T22:11:52Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/25/2026/trump-says-he-is-weighing-military-action-against-cuba",
-          "source_publish_time": "2026-12-25T11:11:26Z"
+          "source_url": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
+          "source_publish_time": "2026-12-27T22:11:52Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-4a8185536ee4792fb7587339",
-      "date": "2026-12-26",
-      "time": "12-25 19:08",
-      "headline_cn": "微软研究称，一起针对金融机构的攻击五天内词元费用低至30美元",
+      "event_id": "dh-event-b3f6fb592aaf4900574bf6b3",
+      "date": "2026-12-28",
+      "time": "12-28 06:09",
+      "headline_cn": "无人机在波兰境内坠毁，波方指责俄罗斯",
       "headline_en": "",
-      "summary": "据Semafor报道，微软发布了一项研究，介绍黑客如何使用AI智能体。研究发现，在一起针对金融机构的攻击中，攻击者五天内的词元（token）费用低至30美元。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，一架无人机周六在波兰境内坠毁，波兰指责俄罗斯应对此负责。此前几天，芬兰击落了一枚疑似来自俄罗斯的导弹。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
-      "source_publish_time": "2026-12-25T11:08:54Z",
+      "source_url": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
+      "source_publish_time": "2026-12-27T22:09:07Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/25/2026/cyber-attacks-spread-further-hitting-major-institutions",
-          "source_publish_time": "2026-12-25T11:08:54Z"
+          "source_url": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
+          "source_publish_time": "2026-12-27T22:09:07Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
+    },
+    {
+      "event_id": "dh-event-4a270d68b074f74d96211215",
+      "date": "2026-12-28",
+      "time": "12-28 06:08",
+      "headline_cn": "报告估计美军补足对伊战争初期消耗的武器需五至十年",
+      "headline_en": "",
+      "summary": "据Semafor转引《纽约时报》报道，美国军方委托撰写的一份报告估计，美军需要五至十年才能补足在对伊朗开战头几周消耗的武器。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
+      "source_publish_time": "2026-12-27T22:08:27Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
+          "source_publish_time": "2026-12-27T22:08:27Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
     }
   ]
 }

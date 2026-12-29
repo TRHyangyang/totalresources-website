@@ -1,93 +1,82 @@
 {
   "schema_version": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-28T08:10:45.059016+08:00",
+  "generated_at": "2026-12-29T08:08:29.697006+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-70c15c7daa4e6474b6b9108d",
-      "date": "2026-12-28",
-      "time": "12-28 06:15",
-      "headline_cn": "中国第三方支付系统成黑客目标，日本个人编号可能泄露",
+      "event_id": "dh-event-6aa32169286196fa703133e8",
+      "date": "2026-12-29",
+      "time": "12-29 06:16",
+      "headline_cn": "美方打击古巴海军造船厂，古巴与美国断交",
       "headline_en": "",
-      "summary": "据Semafor转引财新报道，黑客将中国的第三方支付系统作为攻击目标。Semafor另称，日本一个政府网站遭到攻击，可用于申领养老金和申请护照的个人编号可能已泄露。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor报道，美国打击了古巴一座海军造船厂。古巴与美国断交，否认自己对美国构成直接威胁。古巴还要求联合国安理会召开紧急会议。中国谴责美方对古巴的打击。",
+      "category": "POLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
-      "source_publish_time": "2026-12-27T22:15:22Z",
+      "source_url": "https://www.semafor.com/article/12/28/2026/trump-signals-open-ended-cuba-action",
+      "source_publish_time": "2026-12-28T22:16:23Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
-          "source_publish_time": "2026-12-27T22:15:22Z"
+          "source_url": "https://www.semafor.com/article/12/28/2026/trump-signals-open-ended-cuba-action",
+          "source_publish_time": "2026-12-28T22:16:23Z"
+        },
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
+          "source_publish_time": "2026-12-28T22:18:50Z"
+        },
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
+          "source_publish_time": "2026-12-28T22:20:46Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-8c9cd8f137deb451772e3481",
-      "date": "2026-12-28",
-      "time": "12-28 06:11",
-      "headline_cn": "以色列称已击杀真主党参谋长",
+      "event_id": "dh-event-1ccbc719ef00f1b10eb147e5",
+      "date": "2026-12-29",
+      "time": "12-28 19:44",
+      "headline_cn": "沙特HUMAIN将禁止用其算力训练中国前沿人工智能模型",
       "headline_en": "",
-      "summary": "据Semafor报道，以色列称其周六击杀了真主党参谋长，目的是消除迫在眉睫的威胁。Semafor称，这是以色列新政府首次在境外显著升级军事行动。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，HUMAIN隶属沙特主权财富基金。为取得美国先进芯片出口许可，HUMAIN同意禁止用其算力训练中国前沿人工智能模型。该公司首席执行官向Semafor表示，用户将能通过该公司在沙特的数据中心访问中国开源模型。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
-      "source_publish_time": "2026-12-27T22:11:52Z",
+      "source_url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+      "source_publish_time": "2026-12-28T11:44:09Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/27/2026/israel-kills-senior-hezbollah-leader",
-          "source_publish_time": "2026-12-27T22:11:52Z"
+          "source_url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
+          "source_publish_time": "2026-12-28T11:44:09Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-b3f6fb592aaf4900574bf6b3",
-      "date": "2026-12-28",
-      "time": "12-28 06:09",
-      "headline_cn": "无人机在波兰境内坠毁，波方指责俄罗斯",
+      "event_id": "dh-event-1ad3a14f3903d005348f82cf",
+      "date": "2026-12-29",
+      "time": "12-28 19:13",
+      "headline_cn": "人工智能公司Mistral称十一月遭网络攻击",
       "headline_en": "",
-      "summary": "据Semafor报道，一架无人机周六在波兰境内坠毁，波兰指责俄罗斯应对此负责。此前几天，芬兰击落了一枚疑似来自俄罗斯的导弹。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，欧洲人工智能公司Mistral表示，该公司于十一月遭遇网络攻击。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
-      "source_publish_time": "2026-12-27T22:09:07Z",
+      "source_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+      "source_publish_time": "2026-12-28T11:13:14Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
-          "source_publish_time": "2026-12-27T22:09:07Z"
+          "source_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
+          "source_publish_time": "2026-12-28T11:13:14Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
-    },
-    {
-      "event_id": "dh-event-4a270d68b074f74d96211215",
-      "date": "2026-12-28",
-      "time": "12-28 06:08",
-      "headline_cn": "报告估计美军补足对伊战争初期消耗的武器需五至十年",
-      "headline_en": "",
-      "summary": "据Semafor转引《纽约时报》报道，美国军方委托撰写的一份报告估计，美军需要五至十年才能补足在对伊朗开战头几周消耗的武器。",
-      "category": "ENERGY",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
-      "source_publish_time": "2026-12-27T22:08:27Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/27/2026/report-questions-us-conflict-readiness",
-          "source_publish_time": "2026-12-27T22:08:27Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 4
     }
   ]
 }

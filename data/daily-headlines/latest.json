@@ -1,78 +1,68 @@
 {
   "schema_version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-29T08:08:29.697006+08:00",
+  "generated_at": "2026-12-30T08:09:38.804604+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-6aa32169286196fa703133e8",
-      "date": "2026-12-29",
-      "time": "12-29 06:16",
-      "headline_cn": "美方打击古巴海军造船厂，古巴与美国断交",
+      "event_id": "dh-event-d6c366d277e2e5ef3b3dcbb4",
+      "date": "2026-12-30",
+      "time": "12-30 06:16",
+      "headline_cn": "美古在安理会紧急会议上交锋，中俄英法批评或谴责美方打击",
       "headline_en": "",
-      "summary": "据Semafor报道，美国打击了古巴一座海军造船厂。古巴与美国断交，否认自己对美国构成直接威胁。古巴还要求联合国安理会召开紧急会议。中国谴责美方对古巴的打击。",
-      "category": "POLITICS",
+      "summary": "据Semafor报道，美国与古巴周二在联合国安理会紧急会议上交锋。安理会五个常任理事国中，俄罗斯、中国、法国和英国谴责或批评了美国对古巴的打击。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/28/2026/trump-signals-open-ended-cuba-action",
-      "source_publish_time": "2026-12-28T22:16:23Z",
+      "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
+      "source_publish_time": "2026-12-29T22:16:36Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/28/2026/trump-signals-open-ended-cuba-action",
-          "source_publish_time": "2026-12-28T22:16:23Z"
-        },
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/28/2026/attack-on-cuba-divides-us-allies",
-          "source_publish_time": "2026-12-28T22:18:50Z"
-        },
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/28/2026/china-condemns-us-strikes-on-cuba-as-naked-imperial-ambition",
-          "source_publish_time": "2026-12-28T22:20:46Z"
+          "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
+          "source_publish_time": "2026-12-29T22:16:36Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-1ccbc719ef00f1b10eb147e5",
-      "date": "2026-12-29",
-      "time": "12-28 19:44",
-      "headline_cn": "沙特HUMAIN将禁止用其算力训练中国前沿人工智能模型",
+      "event_id": "dh-event-4c5d3c3cb0e3e9e0990c21c8",
+      "date": "2026-12-30",
+      "time": "12-30 06:21",
+      "headline_cn": "据报中国本周采购美国大豆逾七十万吨",
       "headline_en": "",
-      "summary": "据Semafor报道，HUMAIN隶属沙特主权财富基金。为取得美国先进芯片出口许可，HUMAIN同意禁止用其算力训练中国前沿人工智能模型。该公司首席执行官向Semafor表示，用户将能通过该公司在沙特的数据中心访问中国开源模型。",
-      "category": "TECHNOLOGY",
+      "summary": "据Semafor转述，中国本周采购了超过七十万吨美国大豆。",
+      "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
-      "source_publish_time": "2026-12-28T11:44:09Z",
+      "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
+      "source_publish_time": "2026-12-29T22:21:38Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/28/2026/us-gulf-ties-face-key-test-over-chips",
-          "source_publish_time": "2026-12-28T11:44:09Z"
+          "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
+          "source_publish_time": "2026-12-29T22:21:38Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-1ad3a14f3903d005348f82cf",
-      "date": "2026-12-29",
-      "time": "12-28 19:13",
-      "headline_cn": "人工智能公司Mistral称十一月遭网络攻击",
+      "event_id": "dh-event-4acce908c77442a165b32d15",
+      "date": "2026-12-30",
+      "time": "12-30 06:17",
+      "headline_cn": "谷歌称黑客窃取了两款Gemini模型的代码",
       "headline_en": "",
-      "summary": "据Semafor报道，欧洲人工智能公司Mistral表示，该公司于十一月遭遇网络攻击。",
+      "summary": "据Semafor报道，谷歌周二表示，黑客窃取了该公司两款Gemini人工智能模型的代码。",
       "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
-      "source_publish_time": "2026-12-28T11:13:14Z",
+      "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+      "source_publish_time": "2026-12-29T22:17:24Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/28/2026/ai-firm-mistral-hit-by-cyberattack-underscoring-hacking-threats",
-          "source_publish_time": "2026-12-28T11:13:14Z"
+          "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+          "source_publish_time": "2026-12-29T22:17:24Z"
         }
       ],
       "confidence": "PARTIAL",

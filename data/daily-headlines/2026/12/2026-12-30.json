@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2026-12-30T08:09:38.804604+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-d6c366d277e2e5ef3b3dcbb4",
+      "date": "2026-12-30",
+      "time": "12-30 06:16",
+      "headline_cn": "美古在安理会紧急会议上交锋，中俄英法批评或谴责美方打击",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国与古巴周二在联合国安理会紧急会议上交锋。安理会五个常任理事国中，俄罗斯、中国、法国和英国谴责或批评了美国对古巴的打击。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
+      "source_publish_time": "2026-12-29T22:16:36Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
+          "source_publish_time": "2026-12-29T22:16:36Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-4c5d3c3cb0e3e9e0990c21c8",
+      "date": "2026-12-30",
+      "time": "12-30 06:21",
+      "headline_cn": "据报中国本周采购美国大豆逾七十万吨",
+      "headline_en": "",
+      "summary": "据Semafor转述，中国本周采购了超过七十万吨美国大豆。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
+      "source_publish_time": "2026-12-29T22:21:38Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
+          "source_publish_time": "2026-12-29T22:21:38Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    },
+    {
+      "event_id": "dh-event-4acce908c77442a165b32d15",
+      "date": "2026-12-30",
+      "time": "12-30 06:17",
+      "headline_cn": "谷歌称黑客窃取了两款Gemini模型的代码",
+      "headline_en": "",
+      "summary": "据Semafor报道，谷歌周二表示，黑客窃取了该公司两款Gemini人工智能模型的代码。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+      "source_publish_time": "2026-12-29T22:17:24Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
+          "source_publish_time": "2026-12-29T22:17:24Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 3
+    }
+  ]
+}

@@ -1,72 +1,114 @@
 {
   "schema_version": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-30T08:09:38.804604+08:00",
+  "generated_at": "2026-12-31T08:09:58.300851+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-d6c366d277e2e5ef3b3dcbb4",
-      "date": "2026-12-30",
-      "time": "12-30 06:16",
-      "headline_cn": "美古在安理会紧急会议上交锋，中俄英法批评或谴责美方打击",
+      "event_id": "dh-event-42cd4eda006f191ba44240a2",
+      "date": "2026-12-31",
+      "time": "12-31 06:17",
+      "headline_cn": "美联储纪要显示多数官员担忧抗通胀进展停滞，美股下跌",
       "headline_en": "",
-      "summary": "据Semafor报道，美国与古巴周二在联合国安理会紧急会议上交锋。安理会五个常任理事国中，俄罗斯、中国、法国和英国谴责或批评了美国对古巴的打击。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，美联储十二月会议纪要暗示，美联储可能在2027年继续加息。纪要公布后，美股周三下跌。纪要显示，多数官员担心抑制通胀的进展已停滞。",
+      "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
-      "source_publish_time": "2026-12-29T22:16:36Z",
+      "source_url": "https://www.semafor.com/article/12/30/2026/fed-signals-more-rate-hikes",
+      "source_publish_time": "2026-12-30T22:17:23Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/29/2026/un-meeting-highlights-us-isolation",
-          "source_publish_time": "2026-12-29T22:16:36Z"
+          "source_url": "https://www.semafor.com/article/12/30/2026/fed-signals-more-rate-hikes",
+          "source_publish_time": "2026-12-30T22:17:23Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-4c5d3c3cb0e3e9e0990c21c8",
-      "date": "2026-12-30",
-      "time": "12-30 06:21",
-      "headline_cn": "据报中国本周采购美国大豆逾七十万吨",
+      "event_id": "dh-event-ee5bb35296a18616bf160e5e",
+      "date": "2026-12-31",
+      "time": "12-31 06:20",
+      "headline_cn": "美国国防部称中美因台湾问题发生对峙的风险上升",
       "headline_en": "",
-      "summary": "据Semafor转述，中国本周采购了超过七十万吨美国大豆。",
+      "summary": "据Semafor报道，美国国防部警告，中国军力迅速扩张加大了中美因台湾问题发生对峙的风险。美方同时指出，中国军方近期的高层清洗可能削弱其战备能力。",
       "category": "GEOPOLITICS",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
-      "source_publish_time": "2026-12-29T22:21:38Z",
+      "source_url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict",
+      "source_publish_time": "2026-12-30T22:20:18Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/29/2026/china-ups-us-soybean-purchases",
-          "source_publish_time": "2026-12-29T22:21:38Z"
+          "source_url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict",
+          "source_publish_time": "2026-12-30T22:20:18Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
     },
     {
-      "event_id": "dh-event-4acce908c77442a165b32d15",
-      "date": "2026-12-30",
-      "time": "12-30 06:17",
-      "headline_cn": "谷歌称黑客窃取了两款Gemini模型的代码",
+      "event_id": "dh-event-f151b8afc8377a681c80f403",
+      "date": "2026-12-31",
+      "time": "12-31 06:20",
+      "headline_cn": "德国输电网负责人称电网每天都面临网络或实体安全威胁",
       "headline_en": "",
-      "summary": "据Semafor报道，谷歌周二表示，黑客窃取了该公司两款Gemini人工智能模型的代码。",
+      "summary": "据Semafor报道，德国最大输电网的负责人警告，德国电网每天都面临网络或实体安全威胁。TenneT德国公司负责人向《金融时报》表示，这类攻击还在增多。",
       "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
-      "source_publish_time": "2026-12-29T22:17:24Z",
+      "source_url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day",
+      "source_publish_time": "2026-12-30T22:20:41Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
-          "source_publish_time": "2026-12-29T22:17:24Z"
+          "source_url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day",
+          "source_publish_time": "2026-12-30T22:20:41Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 3
+    },
+    {
+      "event_id": "dh-event-06d55dcafe827b4c25c7ddd9",
+      "date": "2026-12-31",
+      "time": "12-30 19:01",
+      "headline_cn": "特朗普称美方打击古巴后正与古方会谈",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国总统特朗普称，美方对古巴实施军事打击后，正在与古方会谈。他形容会谈情况非常好。美方官员没有透露古方谈判人员的身份或具体议题。",
+      "category": "GEOPOLITICS",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
+      "source_publish_time": "2026-12-30T11:01:40Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
+          "source_publish_time": "2026-12-30T11:01:40Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 4
+    },
+    {
+      "event_id": "dh-event-f5e9a708549a27c7afa1fcb1",
+      "date": "2026-12-31",
+      "time": "12-30 19:06",
+      "headline_cn": "DeepSeek称首次用华为芯片完成新模型的部分训练",
+      "headline_en": "",
+      "summary": "据Semafor报道，DeepSeek本月表示，公司首次使用华为芯片完成了新模型的部分训练任务。月之暗面称，其最新产品支持在国产芯片上执行推理任务。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+      "source_publish_time": "2026-12-30T11:06:41Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
+          "source_publish_time": "2026-12-30T11:06:41Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 5
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "timezone": "Asia/Shanghai",
+  "status": "PUBLISHED",
+  "generated_at": "2027-01-01T08:10:01.293627+08:00",
+  "headlines": [
+    {
+      "event_id": "dh-event-dbb3e8763b7dcc2f20a31c26",
+      "date": "2027-01-01",
+      "time": "12-31 19:47",
+      "headline_cn": "美方据报讨论再度打击伊朗，油价上涨",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国总统特朗普正考虑再次对伊朗采取军事行动的消息传出后，油价上涨。报道援引《纽约时报》和《华尔街日报》称，官员们在特朗普位于佛罗里达州的住所讨论了是否发动打击，但未作最终决定。",
+      "category": "ENERGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
+      "source_publish_time": "2026-12-31T11:47:17Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
+          "source_publish_time": "2026-12-31T11:47:17Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 1
+    },
+    {
+      "event_id": "dh-event-68a44343f1f018c3f9d58ac9",
+      "date": "2027-01-01",
+      "time": "12-31 18:40",
+      "headline_cn": "美国国家安全局呼吁企业和政府转向后量子加密",
+      "headline_en": "",
+      "summary": "据Semafor报道，美国国家安全局发出警告，敦促企业和政府升级加密标准。该局在声明中呼吁从现有加密方式转向后量子加密技术。",
+      "category": "TECHNOLOGY",
+      "source_name": "WWW.SEMAFOR.COM",
+      "source_url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
+      "source_publish_time": "2026-12-31T10:40:14Z",
+      "sources": [
+        {
+          "source_name": "WWW.SEMAFOR.COM",
+          "source_url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
+          "source_publish_time": "2026-12-31T10:40:14Z"
+        }
+      ],
+      "confidence": "PARTIAL",
+      "rank": 2
+    }
+  ]
+}

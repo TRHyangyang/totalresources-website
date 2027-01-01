@@ -1,114 +1,51 @@
 {
   "schema_version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Asia/Shanghai",
   "status": "PUBLISHED",
-  "generated_at": "2026-12-31T08:09:58.300851+08:00",
+  "generated_at": "2027-01-01T08:10:01.293627+08:00",
   "headlines": [
     {
-      "event_id": "dh-event-42cd4eda006f191ba44240a2",
-      "date": "2026-12-31",
-      "time": "12-31 06:17",
-      "headline_cn": "美联储纪要显示多数官员担忧抗通胀进展停滞，美股下跌",
+      "event_id": "dh-event-dbb3e8763b7dcc2f20a31c26",
+      "date": "2027-01-01",
+      "time": "12-31 19:47",
+      "headline_cn": "美方据报讨论再度打击伊朗，油价上涨",
       "headline_en": "",
-      "summary": "据Semafor报道，美联储十二月会议纪要暗示，美联储可能在2027年继续加息。纪要公布后，美股周三下跌。纪要显示，多数官员担心抑制通胀的进展已停滞。",
+      "summary": "据Semafor报道，美国总统特朗普正考虑再次对伊朗采取军事行动的消息传出后，油价上涨。报道援引《纽约时报》和《华尔街日报》称，官员们在特朗普位于佛罗里达州的住所讨论了是否发动打击，但未作最终决定。",
       "category": "ENERGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/30/2026/fed-signals-more-rate-hikes",
-      "source_publish_time": "2026-12-30T22:17:23Z",
+      "source_url": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
+      "source_publish_time": "2026-12-31T11:47:17Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/30/2026/fed-signals-more-rate-hikes",
-          "source_publish_time": "2026-12-30T22:17:23Z"
+          "source_url": "https://www.semafor.com/article/12/31/2026/oil-surges-on-renewed-iran-risks2",
+          "source_publish_time": "2026-12-31T11:47:17Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 1
     },
     {
-      "event_id": "dh-event-ee5bb35296a18616bf160e5e",
-      "date": "2026-12-31",
-      "time": "12-31 06:20",
-      "headline_cn": "美国国防部称中美因台湾问题发生对峙的风险上升",
+      "event_id": "dh-event-68a44343f1f018c3f9d58ac9",
+      "date": "2027-01-01",
+      "time": "12-31 18:40",
+      "headline_cn": "美国国家安全局呼吁企业和政府转向后量子加密",
       "headline_en": "",
-      "summary": "据Semafor报道，美国国防部警告，中国军力迅速扩张加大了中美因台湾问题发生对峙的风险。美方同时指出，中国军方近期的高层清洗可能削弱其战备能力。",
-      "category": "GEOPOLITICS",
+      "summary": "据Semafor报道，美国国家安全局发出警告，敦促企业和政府升级加密标准。该局在声明中呼吁从现有加密方式转向后量子加密技术。",
+      "category": "TECHNOLOGY",
       "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict",
-      "source_publish_time": "2026-12-30T22:20:18Z",
+      "source_url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
+      "source_publish_time": "2026-12-31T10:40:14Z",
       "sources": [
         {
           "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict",
-          "source_publish_time": "2026-12-30T22:20:18Z"
+          "source_url": "https://www.semafor.com/article/12/31/2026/us-intel-issues-encryption-warning",
+          "source_publish_time": "2026-12-31T10:40:14Z"
         }
       ],
       "confidence": "PARTIAL",
       "rank": 2
-    },
-    {
-      "event_id": "dh-event-f151b8afc8377a681c80f403",
-      "date": "2026-12-31",
-      "time": "12-31 06:20",
-      "headline_cn": "德国输电网负责人称电网每天都面临网络或实体安全威胁",
-      "headline_en": "",
-      "summary": "据Semafor报道，德国最大输电网的负责人警告，德国电网每天都面临网络或实体安全威胁。TenneT德国公司负责人向《金融时报》表示，这类攻击还在增多。",
-      "category": "TECHNOLOGY",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day",
-      "source_publish_time": "2026-12-30T22:20:41Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/30/2026/german-grid-faces-threats-every-day",
-          "source_publish_time": "2026-12-30T22:20:41Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 3
-    },
-    {
-      "event_id": "dh-event-06d55dcafe827b4c25c7ddd9",
-      "date": "2026-12-31",
-      "time": "12-30 19:01",
-      "headline_cn": "特朗普称美方打击古巴后正与古方会谈",
-      "headline_en": "",
-      "summary": "据Semafor报道，美国总统特朗普称，美方对古巴实施军事打击后，正在与古方会谈。他形容会谈情况非常好。美方官员没有透露古方谈判人员的身份或具体议题。",
-      "category": "GEOPOLITICS",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-      "source_publish_time": "2026-12-30T11:01:40Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-          "source_publish_time": "2026-12-30T11:01:40Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 4
-    },
-    {
-      "event_id": "dh-event-f5e9a708549a27c7afa1fcb1",
-      "date": "2026-12-31",
-      "time": "12-30 19:06",
-      "headline_cn": "DeepSeek称首次用华为芯片完成新模型的部分训练",
-      "headline_en": "",
-      "summary": "据Semafor报道，DeepSeek本月表示，公司首次使用华为芯片完成了新模型的部分训练任务。月之暗面称，其最新产品支持在国产芯片上执行推理任务。",
-      "category": "TECHNOLOGY",
-      "source_name": "WWW.SEMAFOR.COM",
-      "source_url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
-      "source_publish_time": "2026-12-30T11:06:41Z",
-      "sources": [
-        {
-          "source_name": "WWW.SEMAFOR.COM",
-          "source_url": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
-          "source_publish_time": "2026-12-30T11:06:41Z"
-        }
-      ],
-      "confidence": "PARTIAL",
-      "rank": 5
     }
   ]
 }
